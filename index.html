@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QROL — Sistemas. Orden. Control.</title>
+  <meta name="description" content="QROL: sistemas y automatización para negocios. Sistemas. Orden. Control." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true">Q</div>
+        <div class="brand__text">
+          <div class="brand__name">QROL</div>
+          <div class="brand__tag">Sistemas. Orden. Control.</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#proyectos" class="nav__link">Proyectos</a>
+        <a href="#servicios" class="nav__link">Servicios</a>
+        <a href="#contacto" class="nav__link">Contacto</a>
+      </nav>
+
+      <a class="cta" href="#contacto">Cotizar</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__left">
+        <div class="pill">Soluciones reales para negocios</div>
+        <h1 class="hero__title">
+          Sistemas modernos que se sienten
+          <span class="hero__titleAccent">premium</span>.
+        </h1>
+        <p class="hero__desc">
+          Desarrollo sistemas y PWAs para inventario, catálogos, paneles admin, automatización y control de negocio.
+          Rápidos, bonitos y fáciles de usar.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn--ghost" href="#servicios">Ver servicios</a>
+        </div>
+
+        <div class="hero__meta">
+          <div class="metaCard">
+            <div class="metaCard__k">Entrega</div>
+            <div class="metaCard__v">Rápida</div>
+          </div>
+          <div class="metaCard">
+            <div class="metaCard__k">Formato</div>
+            <div class="metaCard__v">Web / PWA</div>
+          </div>
+          <div class="metaCard">
+            <div class="metaCard__k">Enfoque</div>
+            <div class="metaCard__v">Negocio</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="glassFrame">
+          <div class="glassFrame__top">
+            <div class="dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="glassFrame__label">QROL Console</div>
+          </div>
+          <div class="glassFrame__body">
+            <div class="consoleLine"><span class="dim">•</span> Inventario / ventas / reportes</div>
+            <div class="consoleLine"><span class="dim">•</span> Catálogo + panel admin</div>
+            <div class="consoleLine"><span class="dim">•</span> Base de datos + backups</div>
+            <div class="consoleLine"><span class="dim">•</span> QR / etiquetas / escaneo</div>
+            <div class="consoleLine"><span class="dim">•</span> Automatización y control</div>
+            <div class="consoleFooter">
+              <span class="chip">Supabase</span>
+              <span class="chip">PWA</span>
+              <span class="chip">Deploy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="proyectos" class="section">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">Proyectos</h2>
+          <p class="section__subtitle">Sistemas listos para usar.</p>
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="grid"></div>
+
+      <div id="projectsEmpty" class="empty" hidden>
+        No hay proyectos publicados todavía.
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="servicios" class="section">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">Servicios</h2>
+          <p class="section__subtitle">Sistemas hechos a medida y con estética premium.</p>
+        </div>
+      </div>
+
+      <div id="servicesGrid" class="grid"></div>
+
+      <div id="servicesEmpty" class="empty" hidden>
+        No hay servicios publicados todavía.
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contacto" class="section contact">
+      <div class="contactCard">
+        <div class="contactCard__left">
+          <h3 class="contactTitle">Contacto</h3>
+          <p class="contactDesc">
+            Escríbeme directo y te digo qué conviene para tu negocio, rápido y claro.
+          </p>
+          <div class="contactRow">
+            <div class="label">WhatsApp</div>
+            <div class="value">3411555678</div>
+          </div>
+        </div>
+
+        <div class="contactCard__right">
+          <button id="btnWhats" class="btn btn--primary btn--block">
+            Abrir WhatsApp
+          </button>
+          <button id="btnCopy" class="btn btn--ghost btn--block">
+            Copiar número
+          </button>
+          <div class="miniNote">
+            Respondo en cuanto esté disponible.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__line"></div>
+      <div class="footer__text">© <span id="year"></span> QROL</div>
+    </footer>
+  </main>
+
+  <!-- ✅ SUPABASE (OBLIGATORIO) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
